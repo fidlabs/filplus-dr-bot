@@ -37,7 +37,7 @@
 		"@types/mdast": "^4.0.3",
 		"@types/node": "^20.11.17",
 		"@zondax/filecoin-signing-tools": "^2.4.3",
-		"axios": "^1.6.7",
+		"axios": "^1.22.0",
 		"blakejs": "^1.2.1",
 		"cors": "^2.8.5",
 		"dotenv": "^16.4.3",
